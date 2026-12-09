@@ -74,7 +74,8 @@ nav.menu a:hover{color:var(--mint)}
 .hero h1 span{color:var(--mint)}
 .hero p.sub{font-size:clamp(19px,2.2vw,24px);margin-top:24px;max-width:30em}
 .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-.knipoog{font-family:var(--hand);color:var(--mint);font-size:clamp(36px,4.4vw,54px);line-height:1.1;transform:rotate(-4deg);display:inline-block;margin-top:30px}
+.knipoog2{margin-top:28px}
+.knipoog{font-family:var(--hand);color:var(--mint);font-size:clamp(24px,2.4vw,30px);line-height:1.1;transform:rotate(-4deg);display:inline-block;margin-top:26px}
 .aanspreek{margin-top:26px;font-size:20px;max-width:34em}
 .mark{position:absolute;opacity:.12;pointer-events:none;z-index:0;width:clamp(320px,46vw,640px);height:auto}
 .mark-a{right:-7%;top:50%;transform:translateY(-50%)}
@@ -195,6 +196,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
 .dock{display:none}
 @media (max-width:900px){
   footer{padding-bottom:130px}
+  .hero .cta{gap:10px}.hero .cta .btn{padding-inline:20px}
   .hero-grid>div:first-child,.voorwie{padding-top:0}
   nav.menu,.tel{display:none}
   .bar{justify-content:space-between}
@@ -226,10 +228,8 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
     <a class="logo" href="#top" aria-label="Leasy Lease, naar boven"><svg viewBox="6 20 128 110" aria-hidden="true"><use href="#sy" x="6" y="20" width="128" height="110"/></svg><span class="wm"><span class="w1">Leasy</span><span class="bubble">Lease</span></span></a>
     <nav class="menu" aria-label="Hoofdmenu">
       <a href="#uitleg">Financial Lease</a>
-      <a href="#werkt">In 3 stappen</a>
       <a href="#autobedrijven">Autobedrijven</a>
       <a href="#contact">Contact</a>
-      <a href="#vragen">Vragen</a>
     </nav>
     <div class="tel">Bel <a href="tel:+31000000000"><span class="tbc">[088 000 00 00]</span></a></div>
     <a class="btn btn-o btn-s" href="#aanvraag">Vraag aan</a>
@@ -245,7 +245,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
       <p class="sub">Financial Lease voor ondernemers, met korte lijnen en snel antwoord.</p>
       <div class="cta">
         <a class="btn btn-p" href="#aanvraag">Vraag aan</a>
-        <a class="btn btn-o" href="#contact">Bel of app ons</a>
+        <a class="btn btn-o" href="#contact">Bel of WhatsApp</a>
       </div>
       <span class="knipoog">Leasy peasy.</span>
     </div>
@@ -314,7 +314,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
     <div class="head"><h2 id="h-auto">Voor autobedrijven</h2><p>Je klant heeft de auto gekozen. Wij zorgen dat de financiering geen reden is om te wachten.</p></div>
     <div class="three">
       <div class="card"><h3>Snel een voorstel</h3><p>Stuur de auto, de prijs en de gegevens van je klant. Je klant weet <span class="tbc">[binnen X uur]</span> waar hij aan toe is.</p></div>
-      <div class="card"><h3>Eén aanspreekpunt</h3><p>Je belt of appt met dezelfde persoon, die jouw zaak kent. Geen loket en geen wachtrij.</p></div>
+      <div class="card"><h3>Eén aanspreekpunt</h3><p>Je belt of stuurt een WhatsApp aan dezelfde persoon, die jouw zaak kent. Geen loket en geen wachtrij.</p></div>
       <div class="card"><h3>Helder voor je klant</h3><p>Maandbedrag, looptijd en slottermijn staan vooraf in het voorstel. Geen verrassingen achteraf.</p></div>
     </div>
     <p class="auto-note">Wij regelen de financiering en houden jou op de hoogte. Jij houdt de aandacht bij je klant. <span class="tbc">[Samenwerking en voorwaarden te bevestigen]</span></p>
@@ -385,6 +385,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
         <li>Je zit nog nergens aan vast <span class="tbc">[te bevestigen]</span></li>
         <li>Documenten vragen we later, niet nu</li>
       </ul>
+      <span class="knipoog knipoog2">Geen haast. Wel vaart.</span>
     </div>
 
     <div class="formcard">
