@@ -68,8 +68,9 @@ nav.menu a:hover{color:var(--mint)}
 .btn-s{min-height:48px;padding:10px 22px;font-size:16px}
 
 /* hero */
-.hero{padding-top:clamp(40px,7vw,84px);overflow:hidden;position:relative}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero{padding-top:clamp(32px,4.5vw,60px);padding-bottom:clamp(32px,4vw,52px);overflow:hidden;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.hero-grid>div:first-child{padding-top:26px}
 .hero h1 span{color:var(--mint)}
 .hero p.sub{font-size:clamp(19px,2.2vw,24px);margin-top:24px;max-width:30em}
 .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
@@ -84,8 +85,8 @@ nav.menu a:hover{color:var(--mint)}
 /* rekenhulp */
 .calc{background:var(--nacht);border:1px solid rgba(133,235,200,.35);border-radius:24px;padding:28px}
 .calc h2{font-size:38px;margin-bottom:4px}
-.calc .hint{font-size:15px;color:var(--grijs);margin-bottom:20px}
-.f{margin-bottom:18px}
+.calc .hint{font-size:15px;color:var(--grijs);margin-bottom:14px}
+.f{margin-bottom:14px}
 .f label,.f legend{display:block;font-weight:500;font-size:16px;margin-bottom:8px;padding:0}
 .f small{display:block;color:var(--grijs);font-size:14px;margin-top:6px;line-height:1.4}
 input[type=text],input[type=email],input[type=tel],input[type=number],select{width:100%;min-height:52px;background:var(--nacht2);color:var(--wit);border:1.5px solid var(--grijs);border-radius:12px;padding:12px 14px;font:400 18px var(--tekst);appearance:none}
@@ -97,7 +98,7 @@ input[aria-invalid=true]{border-color:var(--koraal)}
 .err::before{content:"! ";font-weight:700;color:var(--koraal)}
 input[type=range]{width:100%;accent-color:var(--mint);height:32px;margin:4px 0 0}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.res{background:var(--nacht2);border:1px solid var(--lijn);border-radius:16px;padding:20px;margin-top:6px}
+.res{background:var(--nacht2);border:1px solid var(--lijn);border-radius:16px;padding:16px 20px;margin-top:4px}
 .res .big{font-family:var(--kop);font-size:64px;line-height:1;color:var(--mint)}
 .res .lbl{font-size:15px;color:var(--grijs)}
 .res dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:16px 0 0;font-size:16px}
@@ -119,7 +120,8 @@ input[type=range]{width:100%;accent-color:var(--mint);height:32px;margin:4px 0 0
 .head p{margin-top:16px;color:var(--grijs)}
 
 /* uitleg */
-.explain{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.explain{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+.voorwie{padding-top:16px}
 .voorwie .lead{margin-top:14px;font-size:20px;max-width:24em}
 .grijs{color:var(--grijs)}
 .assure2{margin:26px 0 0;padding:0;list-style:none}
@@ -135,7 +137,8 @@ input[type=range]{width:100%;accent-color:var(--mint);height:32px;margin:4px 0 0
 /* team */
 
 /* FAQ */
-.faq{max-width:820px;margin-top:36px}
+.faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faq{margin-top:0}
 details{border-top:1px solid var(--lijn)}
 details:last-child{border-bottom:1px solid var(--lijn)}
 summary{cursor:pointer;list-style:none;padding:22px 44px 22px 0;font-weight:500;font-size:19px;position:relative;min-height:56px}
@@ -170,7 +173,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .hidden{display:none!important}
 
 /* footer */
-footer{padding:56px 0 130px;border-top:1px solid var(--lijn);font-size:15px;color:var(--grijs)}
+footer{padding:56px 0 56px;border-top:1px solid var(--lijn);font-size:15px;color:var(--grijs)}
 .fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px}
 footer h4{font:700 15px var(--tekst);color:var(--wit);margin:0 0 12px}
 footer ul{list-style:none;margin:0;padding:0}
@@ -181,9 +184,11 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
 /* vaste balk mobiel */
 .dock{display:none}
 @media (max-width:900px){
+  footer{padding-bottom:130px}
+  .hero-grid>div:first-child,.voorwie{padding-top:0}
   nav.menu,.tel{display:none}
   .bar{justify-content:space-between}
-  .hero-grid,.explain,.apply-grid,.fgrid{grid-template-columns:1fr;gap:36px}
+  .hero-grid,.explain,.apply-grid,.fgrid,.faqgrid{grid-template-columns:1fr;gap:28px}
   .three{grid-template-columns:1fr}
   .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(14,14,18,.96);border-top:1px solid var(--lijn)}
   .dock .btn{min-height:50px;padding:10px 12px}
@@ -211,7 +216,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
     <a class="logo" href="#top" aria-label="Leasy Lease, naar boven"><svg viewBox="6 20 128 110" aria-hidden="true"><use href="#sy" x="6" y="20" width="128" height="110"/></svg><span class="wm"><span class="w1">Leasy</span><span class="bubble">Lease</span></span></a>
     <nav class="menu" aria-label="Hoofdmenu">
       <a href="#uitleg">Financial Lease</a>
-      <a href="#werkt">Zo werkt het</a>
+      <a href="#werkt">In 3 stappen</a>
       <a href="#autobedrijven">Autobedrijven</a>
       <a href="#contact">Contact</a>
       <a href="#vragen">Vragen</a>
@@ -284,7 +289,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
 
 <section id="werkt" aria-labelledby="h-werkt">
   <div class="wrap">
-    <div class="head"><h2 id="h-werkt">Zo werkt het</h2><p>In drie stappen naar jouw voorstel. Wij helpen je graag op weg.</p></div>
+    <div class="head"><h2 id="h-werkt">Zo regelen we het samen</h2><p>In drie stappen naar jouw voorstel. Wij helpen je graag op weg.</p></div>
     <div class="three">
       <div class="card"><div class="stepno">1</div><h3>Laat ons weten welke auto je wilt</h3><p>Vertel ons welke auto je hebt gekozen, wat hij kost en voor welk bedrijf je aanvraagt. Meer hebben we niet nodig voor een voorstel.</p></div>
       <div class="card"><div class="stepno">2</div><h3>Je ontvangt een helder voorstel</h3><p>Je ziet precies wat je betaalt: het maandbedrag, de looptijd en de slottermijn. <span class="tbc">[Binnen X uur]</span> hoor je van ons.</p></div>
@@ -347,7 +352,7 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
 </section>
 
 <section id="vragen" aria-labelledby="h-faq">
-  <div class="wrap">
+  <div class="wrap faqgrid">
     <h2 id="h-faq">Veelgestelde vragen</h2>
     <div class="faq">
       <details><summary>Hoe snel hoor ik iets?</summary><p><span class="tbc">[Binnen X uur]</span> na je aanvraag heb je een voorstel.</p></details>
