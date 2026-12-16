@@ -18,7 +18,7 @@ h1{font-size:clamp(48px,7.4vw,96px);line-height:.94}
 h2{font-size:clamp(38px,5vw,60px)}
 h3{font-size:30px}
 p{margin:0}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
 section{padding:clamp(44px,6.5vw,76px) 0;scroll-margin-top:76px}
 .muted{color:var(--grijs)}
 .skip{position:absolute;left:-999px;top:8px;background:var(--mint);color:var(--nacht);padding:10px 16px;border-radius:8px;z-index:100}
@@ -176,7 +176,19 @@ footer .legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--lijn);
 
 /* nieuw: menu, pagina-kop, tool */
 nav.menu a[aria-current=page]{color:var(--mint)}
-.pagehero{padding-bottom:clamp(40px,5vw,64px)}
+.pagehero{padding-top:clamp(56px,8vw,104px);padding-bottom:clamp(56px,7vw,96px)}
+.hero{padding-top:clamp(48px,6.5vw,88px)}
+.pagehero .sub{margin-top:28px}
+.pagehero .cta{margin-top:36px}
+.pagehero .mark-hero{right:-12%;opacity:.12;width:clamp(300px,34vw,480px)}
+.pagehero .wrap>*{max-width:34em}
+.pagehero h1{max-width:12em}
+.three{gap:24px;margin-top:48px}
+.auto-note{margin-top:40px}
+.head p{margin-top:20px}
+#vragen .wrap.faqgrid{gap:clamp(28px,5vw,64px)}
+nav.menu{gap:22px}
+@media (max-width:1100px){.bar{gap:16px}nav.menu{gap:16px}.tel{display:none}}
 .pagehero h1{max-width:12em}
 .pagehero .sub{max-width:34em}
 .mark-hero{right:-3%;top:50%;transform:translateY(-50%);width:clamp(320px,40vw,540px);opacity:.3}
