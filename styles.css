@@ -203,6 +203,10 @@ nav.menu{gap:22px}
 .teamgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:48px 0 24px}
 .teamgrid-2{margin-top:36px}
 .achter{margin-top:56px;color:var(--mint)}
+.groep{margin:36px 0 0;position:relative}
+.groep img{width:100%;height:auto;display:block;border-radius:28px;border:1px solid var(--lijn);aspect-ratio:1400/979;object-fit:cover}
+.groep .bt{left:22px;bottom:-22px;padding:9px 18px}
+.groep .bt b{font-size:24px}
 .contactcard{align-self:start;margin-top:0;border-color:rgba(133,235,200,.35)}
 .contactcard p{font-size:20px}
 .duo{position:absolute;right:-14px;bottom:-34px;width:38%;margin:0}
