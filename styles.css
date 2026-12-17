@@ -190,7 +190,7 @@ nav.menu{gap:22px}
 
 /* Over ons: foto's en tekstballon (vorm van de Lease-bubbel uit het logo) */
 .over-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,64px);align-items:center}
-.lucas{margin:0;position:relative;width:min(100%,420px);justify-self:end}
+.lucas{margin:0;position:relative;width:min(100%,310px);justify-self:end;margin-right:clamp(0px,4vw,56px)}
 .lucas img{width:100%;height:auto;display:block;border-radius:28px;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--lijn)}
 .bt{position:absolute;display:flex;flex-direction:column;gap:2px;color:var(--nacht);border-radius:0 18px 18px 18px;padding:12px 20px 12px;margin:0}
 .bt::before{content:"";position:absolute;top:0;left:-12px;width:14px;height:20px;clip-path:polygon(100% 0,100% 100%,0 0);background:inherit}
@@ -218,7 +218,7 @@ nav.menu{gap:22px}
 .bubcard::before{content:"";position:absolute;top:-1px;left:-13px;width:14px;height:20px;clip-path:polygon(100% 0,100% 100%,0 0);background:var(--mint)}
 @media (max-width:900px){
   .over-grid{grid-template-columns:1fr}
-  .lucas{justify-self:start;width:min(100%,340px);margin-left:22px}
+  .lucas{justify-self:start;width:min(100%,250px);margin-left:22px;margin-right:0}
   .teamgrid{grid-template-columns:1fr 1fr;gap:36px 18px}
   .duo{right:-6px}
   .contactcard{grid-column:1/-1}
