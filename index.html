@@ -33,7 +33,13 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
     </nav>
     <div class="tel">Bel <a href="tel:+31000000000"><span class="tbc">[088 000 00 00]</span></a></div>
     <a class="btn btn-o btn-s" href="index.html#aanvraag">Vraag aan</a>
+    <button class="burger" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="mobmenu"><span></span><span></span><span></span></button>
   </div>
+  <nav class="mobmenu" id="mobmenu" aria-label="Hoofdmenu mobiel" hidden>
+    <a href="index.html#uitleg">Financial Lease</a>
+    <a href="autobedrijven.html">Autobedrijven</a>
+    <a href="over-ons.html">Over ons</a>
+  </nav>
 </header>
 
 <main id="inhoud">
@@ -308,6 +314,13 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <script>
 (function(){
+  var b=document.querySelector('.burger'),mm=document.getElementById('mobmenu');
+  if(b&&mm){
+    var set=function(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen');if(o)mm.removeAttribute('hidden');else mm.setAttribute('hidden','')};
+    b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});
+    mm.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  }
   /* vaste balk: alleen tonen als er geen andere koraalrode knop in beeld is */
   var dock=document.querySelector('.dock'),seen={};
   if(dock&&'IntersectionObserver' in window){
