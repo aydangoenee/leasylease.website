@@ -211,6 +211,7 @@ nav.menu{gap:22px}
 .mobmenu a[aria-current=page]{color:var(--mint)}
 .mobmenu a:hover,.mobmenu a:focus-visible{color:var(--mint)}
 @media (max-width:900px){
+  .cta-desktop{display:none}
   .burger{display:flex}
   .bar{gap:10px}.bar .btn-s{margin-left:auto}
   .mobmenu:not([hidden]){display:block}
