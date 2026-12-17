@@ -56,11 +56,11 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
   <div class="wrap apply-grid">
     <div>
       <h2 id="h-aanvraag">Vraag jouw <span style="white-space:nowrap">Financial Lease-voorstel</span> aan.</h2>
-      <p class="lead">Reken je maandbedrag uit en vraag je voorstel meteen aan. Een paar gegevens, en je hoort snel van ons.</p>
+      <p class="lead">Reken je maandbedrag uit en vraag je voorstel meteen aan. Een paar gegevens en je hoort snel van ons.</p>
       <ul class="assure">
-        <li>Twee korte stappen</li>
-        <li>Je zit nog nergens aan vast <span class="tbc">[te bevestigen]</span></li>
-        <li>Documenten vragen we later, niet nu</li>
+        <li>Twee korte stappen.</li>
+        <li>Je zit nog nergens aan vast.</li>
+        <li>Documenten vragen we later, niet nu.</li>
       </ul>
       <span class="knipoog knipoog2">Geen haast. Wel vaart.</span>
     </div>
@@ -69,13 +69,13 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
       <form id="form" novalidate>
         <div id="stap1">
           <div class="prog"><span id="progtxt">Stap 1 van 2</span><span class="track"><span class="fill" id="fill"></span></span></div>
-          <h3>Je auto en je maandbedrag</h3>
-          <div class="f"><label for="auto">Welke auto?</label><input type="text" id="auto" autocomplete="off" aria-describedby="auto-h auto-e" required><small id="auto-h">Bijvoorbeeld: Volkswagen Golf, 2024. Of plak een link.</small><p class="err" id="auto-e"></p></div>
+          <h3>Jouw auto en maandbedrag.</h3>
+          <div class="f"><label for="auto">Welke auto?</label><input type="text" id="auto" autocomplete="off" aria-describedby="auto-h auto-e" required><small id="auto-h">Bijvoorbeeld: Audi Q4 Sportback e-tron 2023. Of plak een link.</small><p class="err" id="auto-e"></p></div>
           <div class="f">
             <label for="prijs">Prijs van de auto</label>
-            <input type="number" id="prijs" inputmode="numeric" min="5000" max="150000" step="500" value="35000" aria-describedby="prijs-h">
+            <input type="number" id="prijs" inputmode="numeric" min="5000" max="150000" step="500" value="35000" >
             <input type="range" id="prijsr" min="5000" max="150000" step="500" value="35000" aria-label="Prijs van de auto, schuifbalk">
-            <small id="prijs-h">Een schatting is genoeg.</small><p class="err" id="prijs-e"></p>
+            <p class="err" id="prijs-e"></p>
           </div>
           <div class="row2">
             <div class="f">
@@ -110,7 +110,7 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
             </dl>
           </div>
           <p class="err calc-err" id="calc-err" role="alert"></p>
-          <p class="note">Dit is een indicatie, geen aanbod. In je voorstel zie je het exacte bedrag. Voor dit voorbeeld rekenen we met <span class="tbc">[een voorbeeldrente van 7%]</span>.</p>
+          <p class="note">Dit is een indicatie, geen aanbod. In je voorstel zie je het exacte bedrag. Voor dit voorbeeld rekenen we met een voorbeeldrente van 7%.</p>
           <div class="actions" style="margin-top:18px"><button type="button" class="btn btn-p" id="next">Volgende</button></div>
         </div>
 
@@ -136,13 +136,13 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
             <button type="button" class="btn btn-o" id="back">Terug</button>
             <button type="submit" class="btn btn-p">Verstuur aanvraag</button>
           </div>
-          <p class="priv">Je zit nog nergens aan vast <span class="tbc">[te bevestigen]</span>. We gebruiken je gegevens alleen voor je aanvraag. Lees de privacyverklaring <span class="tbc">[link]</span>. Leasy Lease bemiddelt in Financial Lease. Je voorstel noemt de financier.</p>
+          <p class="priv">Je zit nog nergens aan vast. We gebruiken je gegevens alleen voor de aanvraag. Leasy Lease bemiddelt in Financial Lease.</p>
         </div>
 
         <div id="klaar" class="ok hidden" tabindex="-1">
           <div class="tick" aria-hidden="true"></div>
           <h3>Gelukt. We gaan ermee aan de slag.</h3>
-          <p>Je contactpersoon laat <span class="tbc">[binnen X uur]</span> van zich horen met je voorstel.</p>
+          <p>We sturen jou zo spoedig mogelijk het voorstel. Haast? Bel ons even.</p>
           <div class="who"><div><b><span class="tbc">[Naam contactpersoon]</span></b><span class="muted" style="display:block;font-size:15px"><span class="tbc">[Direct nummer]</span></span></div></div>
           <p class="muted" style="font-size:16px">Wil je niet wachten? Bel <span class="tbc">[telefoonnummer]</span>. Je ontvangt ook een bevestiging per mail.</p>
           <p class="muted" style="font-size:14px;margin-top:14px">Voorbeeldsite: er is niets verstuurd.</p>
@@ -157,9 +157,9 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
   <div class="wrap">
     <div class="head"><h2 id="h-werkt">Zo regelen we het samen.</h2><p>Zo vraag je Financial Lease aan in drie stappen. Wij helpen je graag op weg.</p></div>
     <div class="three">
-      <div class="card"><div class="stepno">1</div><h3>Laat ons weten welke auto je wilt</h3><p>Vertel ons welke auto je hebt gekozen, wat hij kost en voor welk bedrijf je aanvraagt. Meer hebben we niet nodig voor een voorstel.</p></div>
-      <div class="card"><div class="stepno">2</div><h3>Je ontvangt een helder voorstel</h3><p>Je ziet precies wat je betaalt: het maandbedrag, de looptijd en de slottermijn. <span class="tbc">[Binnen X uur]</span> hoor je van ons.</p></div>
-      <div class="card"><div class="stepno">3</div><h3>Akkoord? Dan regelen wij de rest</h3><p>Je vaste contactpersoon neemt het van je over en houdt je op de hoogte. Dan kun jij de weg op.</p></div>
+      <div class="card"><div class="stepno">1</div><h3>Laat ons weten welke auto.</h3><p>Vertel ons welke auto je hebt gekozen, wat de auto kost en namens welk bedrijf je het Financial Lease-voorstel aanvraagt. Meer hebben we niet nodig voor een voorstel.</p></div>
+      <div class="card"><div class="stepno">2</div><h3>Je ontvangt een helder voorstel.</h3><p>Je ziet precies wat je betaalt. Het maandbedrag, de looptijd en de slottermijn.</p></div>
+      <div class="card"><div class="stepno">3</div><h3>Akkoord? Dan regelen wij de rest.</h3><p>Wij verzorgen de rest van het traject en houden jou op de hoogte.</p></div>
     </div>
   </div>
 </section>
@@ -171,7 +171,7 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
       <p class="lead">Financial Lease van Leasy Lease is er voor ondernemers en zzp'ers.</p>
       <ul class="assure2">
         <li>Voor ondernemers en zzp'ers met een KvK-nummer <span class="grijs">(niet voor particulieren)</span></li>
-        <li>Startend? Dan kun je vaak ook aanvragen, ook zonder jaarcijfers <span class="tbc">[te bevestigen met de financier]</span></li>
+        <li>Startend? Er is veel mogelijk. Ook dan kun je (vaak) een Financial Lease-voorstel aanvragen.</li>
       </ul>
       <p style="margin-top:22px"><a href="#vragen">Lees de veelgestelde vragen</a></p>
     </div>
@@ -181,7 +181,7 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
         <div><dt>Wat het is</dt><dd>Je financiert de auto zakelijk: je betaalt hem in termijnen, voor je bedrijf.</dd></div>
         <div><dt>Wat je betaalt</dt><dd>Een vast maandbedrag en aan het eind een slottermijn.</dd></div>
         <div><dt>De slottermijn</dt><dd>Je ziet hem vooraf in je voorstel.</dd></div>
-        <div><dt>Daarna</dt><dd>Je betaalt de slottermijn en houdt de auto, of je verkoopt hem en lost de slottermijn af. <span class="tbc">[Te bevestigen met de financier]</span></dd></div>
+        <div><dt>Daarna</dt><dd>Je betaalt de slottermijn en houdt de auto, of je verkoopt de auto en lost de slottermijn af.</dd></div>
       </dl>
     </div>
   </div>
@@ -192,11 +192,10 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
     <h2 id="h-faq">Veelgestelde vragen over Financial Lease.</h2>
     <div class="faq">
       <details><summary>Wat is het verschil tussen Financial Lease en operational lease?</summary><p>Bij Financial Lease betaal je de auto in termijnen en word je economisch eigenaar. Bij operational lease blijft de leasemaatschappij eigenaar en betaal je voor het gebruik van de auto.</p></details>
-      <details><summary>Kan ik Financial Lease aanvragen als zzp'er of starter?</summary><p>Financial Lease is er voor ondernemers en zzp'ers met een KvK-nummer. Starters kunnen vaak ook aanvragen, ook zonder jaarcijfers. <span class="tbc">[Te bevestigen met de financier]</span></p></details>
-      <details><summary>Hoe snel hoor ik iets?</summary><p><span class="tbc">[Binnen X uur]</span> na je aanvraag heb je een voorstel.</p></details>
+      <details><summary>Kan ik Financial Lease aanvragen als zzp'er of starter?</summary><p>Financial Lease is er voor ondernemers en zzp'ers met een KvK-nummer. Starters kunnen (vaak) ook aanvragen.</p></details>
+      <details><summary>Hoe snel hoor ik iets?</summary><p>Ontvangen we jouw aanvraag voor 12.00? Dan ontvang je van ons het voorstel dezelfde dag. Nog meer haast? Bel ons en we regelen het.</p></details>
       <details><summary>Wat heb ik nodig?</summary><p><span class="tbc">[Lijst: identiteitsbewijs, KvK-uittreksel, recente bankafschriften, offerte van de auto.]</span> Voor een voorstel hoeft dit nog niet. Dat vraagt je contactpersoon daarna.</p></details>
-      <details><summary>Kan ik eerder stoppen of aflossen?</summary><p><span class="tbc">[Te bevestigen met de financier]</span></p></details>
-      <details><summary>Wie is mijn aanspreekpunt?</summary><p>Je krijgt één vaste contactpersoon, met naam en nummer. Lees meer op <a href="over-ons.html">Over ons</a>. <span class="tbc">[Te bevestigen]</span></p></details>
+      <details><summary>Wie is mijn aanspreekpunt?</summary><p>Je krijgt een vaste contactpersoon. Lees meer op <a href="over-ons.html">Over ons</a>.</p></details>
       <details><summary>Wat kost het?</summary><p>Je ziet het maandbedrag en alle kosten in je voorstel. Geen verrassingen achteraf.</p></details>
     </div>
   </div>
@@ -220,12 +219,12 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
       </div>
       <div>
         <h4>Bedrijfsgegevens</h4>
-        <ul><li>Leasy Lease <span class="tbc">[bedrijfsnaam bv]</span></li><li>KvK <span class="tbc">[nummer]</span></li><li>btw <span class="tbc">[nummer]</span></li></ul>
+        <ul><li>Leasy Lease B.V.</li></ul>
       </div>
     </div>
     <div class="legal">
-      <p>Leasy Lease bemiddelt in Financial Lease. Je voorstel noemt de financier. <span class="tbc">[AFM-vermelding en vergunning, door de jurist te bevestigen]</span></p>
-      <p style="margin-top:8px">Privacyverklaring &middot; Cookies &middot; Algemene voorwaarden &middot; Klachten <span class="tbc">[pagina's volgen]</span></p>
+      <p>Leasy Lease bemiddelt in Financial Lease.</p>
+      <p style="margin-top:8px">Algemene voorwaarden</p>
     </div>
   </div>
 </footer>
@@ -271,7 +270,7 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
   }
   function firstBad(ids){for(var i=0;i<ids.length;i++){if($(ids[i]).getAttribute('aria-invalid')==='true'){$(ids[i]).focus();return}}}
   function v1(){
-    var a=setErr('auto',$('auto').value.trim()?'':'Vul in welke auto je wilt. Een merk en model is genoeg.');
+    var a=setErr('auto',$('auto').value.trim()?'':'Vul in welke auto je wil. Het liefst een link naar de pagina waar de auto te koop staat.');
     var p=num($('prijs'));
     var b=setErr('prijs',p>=5000&&p<=150000?'':'Vul een prijs in tussen € 5.000 en € 150.000.');
     return a&&b;
