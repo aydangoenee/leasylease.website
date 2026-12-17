@@ -16,7 +16,7 @@ try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e
 function naarBoven(){if(!location.hash)window.scrollTo({top:0,left:0,behavior:'instant'})}
 naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarBoven);
 </script>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261217b">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sy" viewBox="6 20 128 110"><g fill="none" stroke="#85EBC8" stroke-width="6" stroke-linecap="round"><line x1="22" y1="60" x2="44" y2="60" stroke-opacity=".6"/><line x1="12" y1="80" x2="40" y2="80"/><line x1="26" y1="100" x2="36" y2="100" stroke-opacity=".3"/></g><g transform="translate(24 0) skewX(-10)"><rect x="41" y="25" width="26" height="100" rx="13" fill="#85EBC8"/><rect x="83" y="25" width="26" height="100" rx="13" fill="#EE6A5B"/></g></symbol></svg>
@@ -33,7 +33,7 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
     </nav>
     <div class="tel">Bel <a href="tel:+31000000000"><span class="tbc">[088 000 00 00]</span></a></div>
     <a class="btn btn-o btn-s" href="index.html#aanvraag">Vraag aan</a>
-    <button class="burger" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="mobmenu"><span></span><span></span><span></span></button>
+    <button class="burger" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="mobmenu" style="background:transparent;border:1px solid #2C2C36;color:#F4F3EE;-webkit-appearance:none;appearance:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
   <nav class="mobmenu" id="mobmenu" aria-label="Hoofdmenu mobiel" hidden>
     <a href="index.html#uitleg">Financial Lease</a>
@@ -121,7 +121,7 @@ naarBoven();addEventListener('load',naarBoven);addEventListener('pageshow',naarB
 (function(){
   var b=document.querySelector('.burger'),mm=document.getElementById('mobmenu');
   if(b&&mm){
-    var set=function(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen');if(o)mm.removeAttribute('hidden');else mm.setAttribute('hidden','')};
+    var ic=b.querySelector('path');var set=function(o){ic.setAttribute('d',o?'M6 6l12 12M18 6L6 18':'M4 7h16M4 12h16M4 17h16');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen');if(o)mm.removeAttribute('hidden');else mm.setAttribute('hidden','')};
     b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});
     mm.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
     document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
